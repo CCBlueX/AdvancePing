@@ -33,12 +33,12 @@ import net.ccbluex.advanceping.utils.MathUtils;
  * @author Izuna
  *
  */
-public class AdvancePingCommand implements CommandExecutor, Listener {
+public class PingCommand implements CommandExecutor, Listener {
 	
 	/**
 	 * 
 	 */
-	public AdvancePingCommand() {
+	public PingCommand() {
 		Bukkit.getPluginManager().registerEvents(this, AdvancePing.advancePing);
 	}
 	
