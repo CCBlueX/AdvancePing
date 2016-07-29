@@ -4,5 +4,7 @@ authors: [CCBlueX]
 
 main: net.ccbluex.advanceping.AdvancePing
 commands:
+  advanceping:
+    aliases: [ap]
   ping:
     aliases: [pong]
